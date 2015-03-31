@@ -5,7 +5,7 @@ Welcome to the E-documentation-of-DC-MIS wiki!
 2.[Specifications](#specifications)
 3. Functionalities
 
-## **ABOUT DC-MIS**
+## ABOUT DC-MIS
 
 The D.C. Management Information System of IIPS is a web application  to speed up the process of managing development center in this educational institute . 
 
