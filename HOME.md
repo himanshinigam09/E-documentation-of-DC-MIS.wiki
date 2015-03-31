@@ -1,7 +1,7 @@
 Welcome to the E-documentation-of-DC-MIS wiki!
 
 # **Overview**
-[ABOUT DC-MIS](https://github.com/himanshinigam09/E-documentation-of-DC-MIS/wiki/HOME)
+1.[ABOUT DC-MIS](https://github.com/himanshinigam09/E-documentation-of-DC-MIS/wiki/HOME)
 2. Specifications
 3. Functionalities
 
