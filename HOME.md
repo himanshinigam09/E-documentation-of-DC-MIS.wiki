@@ -2,7 +2,7 @@ Welcome to the E-documentation-of-DC-MIS wiki!
 
 # **Overview**
 1.[[About DC-MIS|#ABOUT DC-MIS]]
-2.[SPECIFICATIONS](.#---SPECIFICATIONS)
+2.[Specifications](.#---SPECIFICATIONS)
 3. Functionalities
 
 ## **ABOUT DC-MIS**
