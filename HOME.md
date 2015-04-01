@@ -15,11 +15,11 @@ The main objective of this project is to provide the solution for a non-profitab
 
 ## SPECIFICATIONS
 Backend  
-Platform for database: Oracle 8i
-database language: MySQL
-Frontend
-Platform: Sublime text editor
-Language used: PHP
+Platform for database: Oracle 8i  
+database language: MySQL  
+Frontend   
+Platform: Sublime text editor   
+Language used: PHP   
 
 
 ## FUNCTIONALITIES
