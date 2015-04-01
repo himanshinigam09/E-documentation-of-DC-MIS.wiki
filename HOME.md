@@ -1,5 +1,5 @@
 Welcome to the E-documentation-of-DC-MIS wiki!
-![](http://www.seguetech.com/sites/default/files/article/525/image-1445_1.png)
+![](https://github.com/himanshinigam09/E-documentation-of-DC-MIS/blob/master/documentation.png)
 
 # **Overview**
 
