@@ -1,4 +1,5 @@
 Welcome to the E-documentation-of-DC-MIS wiki!
+![](http://www.seguetech.com/sites/default/files/article/525/image-1445_1.png)
 
 # **Overview**
 
@@ -27,7 +28,6 @@ Language used: PHP
 * The site is developed in such a way that every DC member will maintain his/her daily diary and also manages his/her information regarding his/her current project and past project(There will unique id and password provided for the authorized users so they can modify the content as per their interests).
 * The visitors will be provided with limited access to the application(i.e. they can only view the specific contents.)
 * The newly created site have an extra feature of 'Knowledge Center' which is visible to all DC- members which familiarizes them about the advanced technologies like OPEN SOURCE( open source refers to a computer program in which the source code is available to the general public for use and/or modification from its original design) and helps them to know about latest trends in the present IT scenario.
-
 
 
 
